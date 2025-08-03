@@ -1,0 +1,21 @@
+Start
+Ask for income for week 1  
+Ask for income for week 2  
+Ask for income for week 3  
+Ask for income for week 4  
+
+Add all four incomes together  
+Divide the total by 4 to get the weekly average  
+
+Check the weekly average:
+If it's less than 500, use 10% as the tax rate  
+If it's between 500 and 1499.99, use 15%  
+If it's between 1500 and 2499.99, use 20%  
+If it's 2500 or more, use 30%  
+
+Multiply the weekly average by the tax rate to get the withholding amount  
+
+Show the weekly average  
+Show the tax rate  
+Show the withholding amount  
+End
